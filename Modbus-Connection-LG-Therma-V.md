@@ -3,7 +3,7 @@
 
 Download the modbus_lg_heatpump.yaml
 
-Put the file in a folder named integrations
+Put the file in a folder named integrations. Create the folder if not exist.
 
 ![image](https://github.com/user-attachments/assets/b85ebb60-3963-4d8f-8c68-fa098d60591b)
 
