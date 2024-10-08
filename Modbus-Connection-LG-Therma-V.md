@@ -12,6 +12,6 @@ Add a reference to your integration folder in your configuration.yaml.
 
 ![image](https://github.com/user-attachments/assets/be2b6c9a-6929-47da-984c-66d7c3457f64)
 
-Set the secrets in the modbus_lg_heatpump.yaml file
+Set the secrets in your secrets.yaml file
 
 Done
