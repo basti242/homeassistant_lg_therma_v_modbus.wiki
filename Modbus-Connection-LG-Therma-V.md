@@ -14,4 +14,6 @@ Add a reference to your integration folder in your configuration.yaml.
 
 Set the secrets in your secrets.yaml file
 
+Restart your Homeassistant
+
 Done
