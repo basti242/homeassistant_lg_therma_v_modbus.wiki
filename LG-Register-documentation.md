@@ -7,6 +7,9 @@
  00004 | 3 | Auslösung Desinfektionsbetrieb | 0: Status halten / 1: Betriebsstart 
  00005 | 4 | Notaus | 0: Normaler Betrieb / 1: Notaus 
  00006 | 5 | Auslöser Notaus-Betrieb | 0: Status halten / 1: Betriebsstart 
+
+***
+
  ### Diskretes Register (0x02)
  **Register** | **HA Address** | **Description** | **Explanation** 
  --------------- | ------------------- | ---------------------------------------------- | ----------------------------------------------------- 
@@ -27,6 +30,8 @@
  10015 | 14 | Notbetrieb verfügbar (Raumheizung/-Kühlung) | 0: Nicht verfügbar / 1: Verfügbar 
  10016 | 15 | Notbetrieb verfügbar (WW) | 0: Nicht verfügbar / 1: Verfügbar 
  10017 | 16 | Status Mischpumpe | 0: Mischpumpe AUS / 1: Mischpumpe EIN 
+
+***
  ### Input Register (0x04) 
  **Register** | **HA Address** | **Description** | **Explanation** 
  --------------- | ------------------- | --------------------------------- | ------------------------------------------------------------------------------------- 
@@ -64,6 +69,12 @@
  30025 | 24 | Kompressordrehzahl | [Hz] 
  39998 | 39997 | Gerätegruppe | 0x8X (0x80, 0x83, 0x88, 0x89) 
  39999 | 39998 | Geräteinfo | Split: 0<br>Monoblock: 3<br>Hochtemp. : 4<br>Mittlere Temp. : 5<br>System-Boiler: 6 
+
+Note: For products before Dec. 2023, energy registers (30037-30046) and compressor modulation (40024) are not available.
+
+***
+
+
  ### Holding Register (0x03)
  **Register** | **HA Address** | **Description** | **Explanation** 
  --------------- | ------------------- | ------------------- | --------------------------- 
@@ -78,5 +89,3 @@
  40010 | 9 | Energiezustand-Eingang | 0: Nicht verwenden<br>1: Erzwungen Aus (gleich TB_SG1=schließen /<br>TB_SG2=öffnen)<br>2: Normalbetrieb (gleich TB_SG1=öffnen /<br>TB_SG2=öffnen)<br>3 : Ein-Empfehlung (gleich TB_SG1=öffnen /<br>TB_SG2=schließen)<br>4 : Ein-Befehl (gleich TB_SG1=schließen /<br>TB_SG2=schließen)<br>5 : Ein-Befehl Schritt 2 (++ Stromverbrauch<br>verglichen mit Normal)<br>6 : Ein-Empfehlung Schritt 1 (+ Stromverbrauch<br>verglichen mit Normal)<br>7 : Energiesparmodus (- Stromverbrauch<br>verglichen mit Normal)<br>8 : Superenergiesparmodus (-- Stromverbrauch<br>verglichen mit Normal) 
  40024 | 23 | Compressor Modulation | 0: Not Used /40~100:Compressor Modulation 
  49999 | 9998 | Produktinfo |  
-
-Note: For products before Dec. 2023, energy registers (30037-30046) and compressor modulation (40024) are not available.
