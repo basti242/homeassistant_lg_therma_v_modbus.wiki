@@ -9,7 +9,7 @@
 | 00005 | switch.emergency_stop | Emergency Stop | 0: Normal / 1: Emergency |
 | 00006 | switch.start_emergency_mode | Start Emergency Mode | 0: Stop / 1: Start |
 
-## Discrete Register (0x02)
+## (0x02) Discrete Register 
 
 | Register | HA Address | Description | Values |
 |----------|------------|-------------|--------|
