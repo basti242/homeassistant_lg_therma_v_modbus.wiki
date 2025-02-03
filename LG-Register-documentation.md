@@ -1,5 +1,5 @@
-# Register <a name="register"></a>
-### Coil Register (0x01)
+
+## Coil Register (0x01)
 
 | **Register**  | **Homeassistant** | **Description**                                | **Explanation of the values**             | **LG Doc** | **Note**      |
 |---------------|-------------------|------------------------------------------------|-------------------------------------      |------------|---------------|
@@ -10,7 +10,7 @@
 | 00005         | 4                 | Notaus                                         | 0: Normaler Betrieb / 1: Notaus           | TRUE       |               |
 | 00006         | 5                 | Auslöser Notaus-Betrieb                        | 0: Status halten / 1: Betriebsstart       | TRUE       |               |
 
-### Diskretes Register (0x02)
+## Diskretes Register (0x02)
 
 | **Register**  | **Homeassistant** | **Description**                             | **Explanation of the values**                        | **LG Doc** | **Note**      |
 |---------------|-------------------|----------------------------------------------|-----------------------------------------------------|------------|---------------|
@@ -32,7 +32,7 @@
 | 10016         | 15                | Notbetrieb verfügbar (WW)                    | 0: Nicht verfügbar / 1: Verfügbar                   | TRUE       |               |
 | 10017         | 16                | Status Mischpumpe                            | 0: Mischpumpe AUS / 1: Mischpumpe EIN               | TRUE       |               |
 
-### Input Register (0x04) 
+## Input Register (0x04) 
 
 | **Register** | **Homeassistant** | **Description**                     | **Explanation of the values**                                                        | **LG Doc** | **Note**                           |
 |---------------|-------------------|---------------------------------    |-------------------------------------------------------------------------------------|------------|------------------------------------|
