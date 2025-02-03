@@ -1,11 +1,14 @@
-[Description](#description)  
-[Basics](#basics)  
-[How to install](#howtoinstall)  
-> [Gateway](#gateway)  
-> [Homeassistant](#homeassistant)  
-> [Heatpump](#heatpump)
+1. [Basics](https://github.com/basti242/homeassistant_lg_therma_v_modbus/wiki/Basics)   
+2. [How to install](#howtoinstall)  
+  a) [Gateway](#gateway)  
+  b) [Homeassistant](#homeassistant)  
+  C) [Heatpump](#heatpump)
 
-[Dashboard](#dashboard)  
+3. [Dashboard](#dashboard) 
+
+
+***
+ 
 
 # Description <a name="description"></a>
 This package is for connecting and controlling an LG Therma V heat pump with Homeassistant via modbus.  
