@@ -10,7 +10,7 @@
 | 00005         | 4                 | Notaus                                         | 0: Normaler Betrieb / 1: Notaus           | TRUE       |               |
 | 00006         | 5                 | Auslöser Notaus-Betrieb                        | 0: Status halten / 1: Betriebsstart       | TRUE       |               |
 
-## Diskretes Register (0x02)
+## Discrete Register (0x02)
 
 | **Register**  | **Homeassistant** | **Description**                             | **Explanation of the values**                        | **LG Doc** | **Note**      |
 |---------------|-------------------|----------------------------------------------|-----------------------------------------------------|------------|---------------|
