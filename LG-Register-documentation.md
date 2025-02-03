@@ -56,4 +56,4 @@
 | 40010 | select.energy_input_state | Energy Input State | Various Modes |
 | 40024 | number.compressor_modulation | Compressor Modulation | 0: Not Used / 40-100: Modulation |
 
-For products after Dec. 2023, energy registers (30037-30046) and compressor modulation (40024) are available.
+For products before Dec. 2023, energy registers (30037-30046) and compressor modulation (40024) are not available.
