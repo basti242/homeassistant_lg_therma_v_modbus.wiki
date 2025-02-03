@@ -71,7 +71,7 @@
 | 39998         | 39997             | Gerätegruppe                        | 0x8X (0x80, 0x83, 0x88, 0x89)                                                       | TRUE       |                                    |
 | 39999         | 39998             | Geräteinfo                          | Split: 0<br>Monoblock: 3<br>Hochtemp. : 4<br>Mittlere Temp. : 5<br>System-Boiler: 6 | TRUE       |                                    |
 
-### Holding Register (0x03)
+## Holding Register (0x03)
 
 | **Register**  | **Homeassistant** | **Description**                         | **Explanation of the values**                                                               | **LG Doc** | **Note**                               |
 |---------------|-------------------|-------------------                      |---------------------------                                                                  |------------|--------------                          |
