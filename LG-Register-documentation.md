@@ -1,7 +1,7 @@
 # Register <a name="register"></a>
 ### Coil Register (0x01)
 
-| **Register**  | **Homeassistant** | **Description**                                | **Explanation of the values**             | **LG Doc** | **Note**      |
+| **Register**  | **HA Address** | **Description**                                | **Explanation of the values**             | **LG Doc** | **Note**      |
 |---------------|-------------------|------------------------------------------------|-------------------------------------      |------------|---------------|
 | 00001         | 0                 | Aktivieren / Deaktivieren (Heizung / Kühlung)  | 0 : Betrieb AUS / 1 : Betrieb EIN         | TRUE       |               |
 | 00002         | 1                 | Aktivieren / Deaktivieren (DHW)                | 0 : Betrieb AUS / 1 : Betrieb EIN         | TRUE       |               |
@@ -12,7 +12,7 @@
 
 ### Diskretes Register (0x02)
 
-| **Register**  | **Homeassistant** | **Description**                             | **Explanation of the values**                        | **LG Doc** | **Note**      |
+| **Register**  | **HA Address** | **Description**                             | **Explanation of the values**                        | **LG Doc** | **Note**      |
 |---------------|-------------------|----------------------------------------------|-----------------------------------------------------|------------|---------------|
 | 10001         | 0                 | Status Wasserdurchfluss                      | 0: Durchflussrate OK / 1: Durchflussrate zu niedrig | TRUE       |               |
 | 10002         | 1                 | Wasserpumpenstatus                           | 0: Wasserpumpen AUS / 1: Wasserpumpen EIN           | TRUE       |               |
@@ -34,7 +34,7 @@
 
 ### Input Register (0x04) 
 
-| **Register** | **Homeassistant** | **Description**                     | **Explanation of the values**                                                        | **LG Doc** | **Note**                           |
+| **Register** | **HA Address** | **Description**                     | **Explanation of the values**                                                        | **LG Doc** | **Note**                           |
 |---------------|-------------------|---------------------------------    |-------------------------------------------------------------------------------------|------------|------------------------------------|
 | 30001         | 0                 | Fehlerkennung                       | Fehlerkennung                                                                       | TRUE       |                                    |
 | 30002         | 1                 | ODU-Betriebszyklus                  | 0: Standby (AUS) / 1: Kühlung / 2: Heizung                                          | TRUE       |                                    |
@@ -73,7 +73,7 @@
 
 ### Holding Register (0x03)
 
-| **Register**  | **Homeassistant** | **Description**                         | **Explanation of the values**                                                               | **LG Doc** | **Note**                               |
+| **Register**  | **HA Address** | **Description**                         | **Explanation of the values**                                                               | **LG Doc** | **Note**                               |
 |---------------|-------------------|-------------------                      |---------------------------                                                                  |------------|--------------                          |
 | 40001         | 0                 | Betriebsmodus (Kreis 1/2)               | 0: Kühlung / 4: Heizung / 3: Auto                                                           | TRUE       |                                        |
 | 40002         | 1                 | Steuermethode (Kreis 1/2)               | 0: Wasserauslasstemp. Steuerung <br>1: Wassereinlasstemp. Steuerung<br>2: Raumluftsteuerung | TRUE       |                                        | 
