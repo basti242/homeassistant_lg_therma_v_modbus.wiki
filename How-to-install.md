@@ -1,4 +1,4 @@
-### Gateway <a name="gateway"></a>
+## Gateway <a name="gateway"></a>
 ![IMG_4261](https://github.com/user-attachments/assets/59bbd424-c406-4b6a-b33f-670361443392)
 
 Tested Gateways:
