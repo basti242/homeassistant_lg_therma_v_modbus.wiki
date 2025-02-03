@@ -1,4 +1,4 @@
-## Coil Register (0x01)
+## (0x01) Coil Register 
 
 | Register | HA Address | Description | Values |
 |----------|------------|-------------|--------|
@@ -28,7 +28,7 @@
 | 10015 | binary_sensor.heating_cooling_emergency_mode | Heating/Cooling Emergency Mode | 0: Not Available / 1: Available |
 | 10016 | binary_sensor.dhw_emergency_mode | DHW Emergency Mode | 0: Not Available / 1: Available |
 
-## Input Register (0x04)
+## (0x04) Input Register 
 
 | Register | HA Address | Description | Unit |
 |----------|------------|-------------|------|
@@ -44,7 +44,7 @@
 | 30014 | sensor.water_pressure | Water Pressure | 0.1 bar x10 |
 | 30025 | sensor.compressor_speed | Compressor Speed | Hz |
 
-## Holding Register (0x03)
+## (0x03) Holding Register 
 
 | Register | HA Address | Description | Values |
 |----------|------------|-------------|--------|
